@@ -34,30 +34,30 @@
     <path d="M385.4 80H731.8" stroke="#445468" stroke-dasharray="1.5 4.5"/>
     <text x="833" y="84" fill="#b7dfff" text-anchor="end">Programador</text>
     <text x="318" y="117" fill="#a5b4c6">- Stack</text>
-    <path d="M388 113H833" stroke="#445468"/>
+    <path d="M393.9 113H833" stroke="#445468"/>
     <text x="318" y="142" fill="#ffb677">Front-end:</text>
     <path d="M410.7 138H479.0" stroke="#445468" stroke-dasharray="1.5 4.5"/>
     <text x="833" y="142" fill="#b7dfff" text-anchor="end">React · Next.js · JavaScript · HTML · CSS</text>
     <text x="318" y="167" fill="#ffb677">Back-end:</text>
     <path d="M402.3 163H647.6" stroke="#445468" stroke-dasharray="1.5 4.5"/>
     <text x="833" y="167" fill="#b7dfff" text-anchor="end">Node.js · PHP · MySQL</text>
-    <text x="318" y="192" fill="#ffb677">Scripts:</text>
-    <path d="M393.9 188H613.8" stroke="#445468" stroke-dasharray="1.5 4.5"/>
-    <text x="833" y="192" fill="#b7dfff" text-anchor="end">Python · Lua · PowerShell</text>
-    <text x="318" y="217" fill="#ffb677">Ambiente:</text>
-    <path d="M402.3 213H563.3" stroke="#445468" stroke-dasharray="1.5 4.5"/>
-    <text x="833" y="217" fill="#b7dfff" text-anchor="end">Windows Terminal · Raspberry Pi</text>
-    <text x="318" y="250" fill="#a5b4c6">- Links</text>
-    <path d="M388 246H833" stroke="#445468"/>
-    <text x="318" y="275" fill="#ffb677">GitHub:</text>
-    <path d="M385.4 271H715.0" stroke="#445468" stroke-dasharray="1.5 4.5"/>
-    <text x="833" y="275" fill="#b7dfff" text-anchor="end">KRAYz-Oficial</text>
-    <text x="318" y="300" fill="#ffb677">CodePen:</text>
-    <path d="M393.9 296H715.0" stroke="#445468" stroke-dasharray="1.5 4.5"/>
-    <text x="833" y="300" fill="#b7dfff" text-anchor="end">KRAYz-Oficial</text>
-    <text x="318" y="325" fill="#ffb677">Instagram:</text>
-    <path d="M410.7 321H740.3" stroke="#445468" stroke-dasharray="1.5 4.5"/>
-    <text x="833" y="325" fill="#b7dfff" text-anchor="end">@krayz.dev</text>
+    <text x="318" y="192" fill="#ffb677">Linguagens:</text>
+    <path d="M419.2 188H757.1" stroke="#445468" stroke-dasharray="1.5 4.5"/>
+    <text x="833" y="192" fill="#b7dfff" text-anchor="end">C# · C++</text>
+    <text x="318" y="217" fill="#ffb677">Scripts:</text>
+    <path d="M393.9 213H613.8" stroke="#445468" stroke-dasharray="1.5 4.5"/>
+    <text x="833" y="217" fill="#b7dfff" text-anchor="end">Python · Lua · PowerShell</text>
+    <text x="318" y="250" fill="#a5b4c6">- Ambiente</text>
+    <path d="M419.2 246H833" stroke="#445468"/>
+    <text x="318" y="275" fill="#ffb677">Sistemas:</text>
+    <path d="M402.3 271H698.1" stroke="#445468" stroke-dasharray="1.5 4.5"/>
+    <text x="833" y="275" fill="#b7dfff" text-anchor="end">Windows · Linux</text>
+    <text x="318" y="300" fill="#ffb677">Terminal:</text>
+    <path d="M402.3 296H689.7" stroke="#445468" stroke-dasharray="1.5 4.5"/>
+    <text x="833" y="300" fill="#b7dfff" text-anchor="end">Windows Terminal</text>
+    <text x="318" y="325" fill="#ffb677">Plataforma:</text>
+    <path d="M419.2 321H774.0" stroke="#445468" stroke-dasharray="1.5 4.5"/>
+    <text x="833" y="325" fill="#b7dfff" text-anchor="end">GitHub</text>
   </g>
   </g>
 </svg>
