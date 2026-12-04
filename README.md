@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  Programador com foco em <strong>React</strong> e <strong>Node.js</strong>.<br>
+  Programador com foco em <strong>C#</strong> e <strong>C++</strong>.<br>
   <a href="https://github.com/KRAYz-Oficial?tab=repositories">Ver repositórios</a>
 </p>
 
