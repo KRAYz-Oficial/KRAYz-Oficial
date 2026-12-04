@@ -5,10 +5,6 @@
   </picture>
 </p>
 
-<p align="center">
-  Programador com foco em <strong>C#</strong> e <strong>C++</strong>.<br>
-</p>
-
 ## Tecnologias
 
 <p>
