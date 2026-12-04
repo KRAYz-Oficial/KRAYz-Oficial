@@ -7,7 +7,6 @@
 
 <p align="center">
   Programador com foco em <strong>C#</strong> e <strong>C++</strong>.<br>
-  <a href="https://github.com/KRAYz-Oficial?tab=repositories">Ver repositórios</a>
 </p>
 
 ## Tecnologias
